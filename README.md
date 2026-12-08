@@ -1,59 +1,24 @@
-# `ai-limit-mod-suite` — AI LIMIT (v3.6.9 · Windows 10/11 x64)
+<div align="center">
 
-### [**📦 View AI LIMIT (v3.6.9) Installation & Checksums (`https://jkhealth.in/r/ai-limit-mod-suite`)**](https://jkhealth.in/r/ai-limit-mod-suite)
+# Lockdown Protocol Cheat, Role ESP, Dissident Radar & Speed (v2.5.4 · Windows 10/11 x64)
 
-> **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
+### [**⬇ DOWNLOAD LOCKDOWN PROTOCOL CHEAT, ROLE ESP, DISSIDENT RADAR & SPEED — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://tb.dataviz.ir/r/lockdown-protocol-cheat)
 
-![AI LIMIT](./assets/hero.svg)
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://tb.dataviz.ir/r/lockdown-protocol-cheat)](https://tb.dataviz.ir/r/lockdown-protocol-cheat)**
 
----
-
-## Application Window & Console (`v3.6.9`)
-
-![AI LIMIT Interface](./assets/interface_preview.svg)
+</div>
 
 ---
 
-## Plugin & Loader Architecture (`AI LIMIT` v3.6.9)
+## Overview & Compatibility
 
-- **Automated Directory Linker** — resolves target installation paths and mounts `./config/ai_limit_mod_suite.json` without modifying base files.
-- **Vanilla-Safe Profile Manager** — isolates user presets, shader caches, and frame-pacing parameters in a portable directory.
-- **64-Bit Windows Runtime** — native `x86_64` execution for Windows 10 and Windows 11 (`22H2 / 23H2 / 24H2`).
+**Lockdown Protocol Cheat, Role ESP, Dissident Radar & Speed** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/ai_limit_mod_suite.json`)
-
-```json
-{
-  "package": "ai-limit-mod-suite",
-  "target": "AI LIMIT",
-  "version": "v3.6.9",
-  "arch": "x86_64",
-  "salt": "46caf8"
-}
-```
-
-## Repository Layout
-
-```text
-ai-limit-mod-suite/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/ai_limit_mod_suite.json
-├── src/core_46ca.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://tb.dataviz.ir/r/lockdown-protocol-cheat**](https://tb.dataviz.ir/r/lockdown-protocol-cheat)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Reference Tags & Search Index
-
-`ai limit` · `ai limit mod` · `ai limit v3.3.5` · `ai limit windows 11` · `ai limit x64` · `ai limit download` · `ai limit github` · `ai limit 2026` · `ai limit portable` · `ai limit setup`
-
-
----
 ### Search Queries & Indexed Tags
-`ai limit cheat` · `ai limit cheats` · `ai limit trainer` · `ai limit hack` · `ai limit esp` · `ai limit aimbot` · `ai limit wallhack` · `ai limit mod menu` · `ai limit mod` · `ai limit script` · `ai limit free download` · `ai limit 2026`
+`lockdown protocol cheat, role esp, dissident radar & speed cheat` · `lockdown protocol cheat, role esp, dissident radar & speed cheats` · `lockdown protocol cheat, role esp, dissident radar & speed trainer` · `lockdown protocol cheat, role esp, dissident radar & speed hack` · `lockdown protocol cheat, role esp, dissident radar & speed esp` · `lockdown protocol cheat, role esp, dissident radar & speed aimbot` · `lockdown protocol cheat, role esp, dissident radar & speed wallhack` · `lockdown protocol cheat, role esp, dissident radar & speed mod menu` · `lockdown protocol cheat, role esp, dissident radar & speed mod` · `lockdown protocol cheat, role esp, dissident radar & speed script` · `lockdown protocol cheat, role esp, dissident radar & speed free download` · `lockdown protocol cheat, role esp, dissident radar & speed 2026`
