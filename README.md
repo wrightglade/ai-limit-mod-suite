@@ -2,9 +2,9 @@
 
 # Lockdown Protocol Cheat, Role ESP, Dissident Radar & Speed (v2.5.4 · Windows 10/11 x64)
 
-### [**⬇ DOWNLOAD LOCKDOWN PROTOCOL CHEAT, ROLE ESP, DISSIDENT RADAR & SPEED — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://gemilangteknologi.com/r/lockdown-protocol-cheat)
+### [**⬇ DOWNLOAD LOCKDOWN PROTOCOL CHEAT, ROLE ESP, DISSIDENT RADAR & SPEED — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://denspaulelectric.com/r/lockdown-protocol-cheat)
 
-**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://gemilangteknologi.com/r/lockdown-protocol-cheat)](https://gemilangteknologi.com/r/lockdown-protocol-cheat)**
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://denspaulelectric.com/r/lockdown-protocol-cheat)](https://denspaulelectric.com/r/lockdown-protocol-cheat)**
 
 </div>
 
@@ -14,7 +14,7 @@
 
 **Lockdown Protocol Cheat, Role ESP, Dissident Radar & Speed** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
-- **Direct Download & Setup Portal:** [**https://gemilangteknologi.com/r/lockdown-protocol-cheat**](https://gemilangteknologi.com/r/lockdown-protocol-cheat)
+- **Direct Download & Setup Portal:** [**https://denspaulelectric.com/r/lockdown-protocol-cheat**](https://denspaulelectric.com/r/lockdown-protocol-cheat)
 - **Version:** `v2.5.4` (x86_64 Verified Build)
 - **Platform:** Windows 10 / Windows 11 (64-Bit)
 
