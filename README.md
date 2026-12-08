@@ -1,6 +1,6 @@
 # `ai-limit-mod-suite` — AI LIMIT (v3.6.9 · Windows 10/11 x64)
 
-### [**📦 View AI LIMIT (v3.6.9) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View AI LIMIT (v3.6.9) Installation & Checksums (`https://jkhealth.in/r/ai-limit-mod-suite`)**](https://jkhealth.in/r/ai-limit-mod-suite)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -52,3 +52,8 @@ ai-limit-mod-suite/
 ## Reference Tags & Search Index
 
 `ai limit` · `ai limit mod` · `ai limit v3.3.5` · `ai limit windows 11` · `ai limit x64` · `ai limit download` · `ai limit github` · `ai limit 2026` · `ai limit portable` · `ai limit setup`
+
+
+---
+### Search Queries & Indexed Tags
+`ai limit cheat` · `ai limit cheats` · `ai limit trainer` · `ai limit hack` · `ai limit esp` · `ai limit aimbot` · `ai limit wallhack` · `ai limit mod menu` · `ai limit mod` · `ai limit script` · `ai limit free download` · `ai limit 2026`
